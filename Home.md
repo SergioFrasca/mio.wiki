@@ -1,2 +1,2 @@
-[ERROR] Plugin org.openrewrite.maven:rewrite-maven-plugin:6.90.0 or one of its dependencies could not be resolved:
-[ERROR] 	The following artifacts could not be resolved: org.openrewrite.maven:rewrite-maven-plugin:pom:6.90.0 (absent): Could not transfer artifact org.openrewrite.maven:rewrite-maven-plugin:pom:6.90.0 from/to nexus-UCS (https://artifactory.devops.internal.unicreditgroup.eu/artifactory/maven-group/): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+-Djavax.net.ssl.trustStoreType=Windows-ROOT
+-Djavax.net.ssl.trustStore=NONE
