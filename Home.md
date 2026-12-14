@@ -1,18 +1,15 @@
-$utf8 = [System.Text.UTF8Encoding]::new($false, $true)
+$sourceEncoding = [System.Text.Encoding]::GetEncoding("ISO-8859-1")
+$targetEncoding = [System.Text.UTF8Encoding]::new($false)
 
-$files = @(Get-ChildItem -Path . -Recurse -Filter "*.java" -File |
-    Where-Object {
-        $_.FullName -notmatch '\\(target|build|\.git)\\'
-    } |
-    Where-Object {
-        try {
-            $bytes = [System.IO.File]::ReadAllBytes($_.FullName)
-            $null = $utf8.GetString($bytes)
-            $false
-        }
-        catch [System.Text.DecoderFallbackException] {
-            $true
-        }
-    })
+foreach ($file in $files) {
+    $bytes = [System.IO.File]::ReadAllBytes($file.FullName)
+    $content = $sourceEncoding.GetString($bytes)
 
-Write-Host "File da convertire: $($files.Count)"
+    [System.IO.File]::WriteAllText(
+        $file.FullName,
+        $content,
+        $targetEncoding
+    )
+}
+
+Write-Host "Convertiti $($files.Count) file."
