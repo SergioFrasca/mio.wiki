@@ -1,1 +1,1 @@
-mvn -U org.openrewrite.maven:rewrite-maven-plugin:6.90.0:runNoFork -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:3.86.1 -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JakartaEE10
+mvn -U -Popenrewrite org.openrewrite.maven:rewrite-maven-plugin:6.90.0:dryRunNoFork
