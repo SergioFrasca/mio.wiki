@@ -1,1 +1,1 @@
-No plugin found for prefix 'rewrite' in the current project and in the plugin groups [org.apache.maven.plugins, org.codehaus.mojo] available from the repositories [local (C:\Users\EE11478\.m2\repository), nexus-UCS (https://artifactory.devops.internal.unicreditgroup.eu/artifactory/maven-group/)] -> [Help 1]
+mvn -U org.openrewrite.maven:rewrite-maven-plugin:6.90.0:runNoFork -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:3.86.1 -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JakartaEE10
