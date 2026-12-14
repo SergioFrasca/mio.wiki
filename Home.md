@@ -1,1 +1,1 @@
-mvn -Popenrewrite rewrite:runNoFork
+No plugin found for prefix 'rewrite' in the current project and in the plugin groups [org.apache.maven.plugins, org.codehaus.mojo] available from the repositories [local (C:\Users\EE11478\.m2\repository), nexus-UCS (https://artifactory.devops.internal.unicreditgroup.eu/artifactory/maven-group/)] -> [Help 1]
