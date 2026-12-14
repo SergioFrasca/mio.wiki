@@ -1,1 +1,1 @@
--U org.openrewrite.maven:rewrite-maven-plugin:6.46.1:runNoFork -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:3.42.1 -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JavaxXmlBindMigrationToJakartaXmlBind
+-U org.openrewrite.maven:rewrite-maven-plugin:6.46.1:runNoFork -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:3.42.1 -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JavaxMigrationToJakarta
