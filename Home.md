@@ -1,2 +1,1 @@
-[ERROR] Plugin org.openrewrite.maven:rewrite-maven-plugin:6.90.0 or one of its dependencies could not be resolved:
-[ERROR] 	Could not find artifact org.openrewrite.maven:rewrite-maven-plugin:jar:6.90.0 in nexus-UCS (https://artifactory.devops.internal.unicreditgroup.eu/artifactory/maven-group/)
+-U org.openrewrite.maven:rewrite-maven-plugin:6.46.1:dryRunNoFork -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-migrate-java:3.42.1 -Drewrite.activeRecipes=org.openrewrite.java.migrate.jakarta.JakartaEE10
